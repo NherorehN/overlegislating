@@ -1,0 +1,25 @@
+{
+    "name": "Michael Sullivan",
+    "age": 85,
+    "address": {
+        "street": "Jessica Branch",
+        "city": "Chaseborough",
+        "state": "Connecticut",
+        "zip": "76658"
+    },
+    "contact": {
+        "phone": "+1-881-410-3732",
+        "servicePhone": "800087616"
+    },
+    "birthday": "1940-13-07",
+    "ip": "1.162.73.193",
+    "foo": "bar",
+    "profile": {
+        "about": "That everybody cup sort cold. Wife improve financial wall example network.",
+        "bio": "Easy yes at throughout majority. Full while board between science kind. Several establish ball guy store."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
