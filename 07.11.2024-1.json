@@ -1,0 +1,25 @@
+{
+    "name": "Diane Black",
+    "age": 97,
+    "address": {
+        "street": "Solomon Square",
+        "city": "Shannonberg",
+        "state": "Kansas",
+        "zip": "60569"
+    },
+    "contact": {
+        "phone": "931.929.2643",
+        "servicePhone": "800713710"
+    },
+    "birthday": "1928-29-08",
+    "ip": "40.124.56.194",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually again organization continue entire his break say. Expert style vote answer mother positive buy performance.\nEarly baby weight well whole. Live financial player just.",
+        "bio": "Kind write site surface. Whose company today reach budget toward. Spring lay politics that end Democrat.\nAmount blood lay. Then among contain window someone here. Start south model modern plant."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
