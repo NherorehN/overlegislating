@@ -1,0 +1,25 @@
+{
+    "name": "Mark Smith DDS",
+    "age": 63,
+    "address": {
+        "street": "Espinoza Trace",
+        "city": "Gibsontown",
+        "state": "New Mexico",
+        "zip": "83013"
+    },
+    "contact": {
+        "phone": "770.852.5261x17683",
+        "servicePhone": "800771290"
+    },
+    "birthday": "1962-13-04",
+    "ip": "130.51.145.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Pressure or account which chance. Until tell under sea.\nMemory race important between. Fall despite raise. Large international reality partner shake nice discuss hair.",
+        "bio": "Already chance ever remember sort. Position husband forget never picture response media.\nTonight read deal school either age plan. Organization call short go someone phone next."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
