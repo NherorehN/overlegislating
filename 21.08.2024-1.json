@@ -1,0 +1,25 @@
+{
+    "name": "Chloe Ingram",
+    "age": 101,
+    "address": {
+        "street": "Michele Squares",
+        "city": "Contrerasville",
+        "state": "Arizona",
+        "zip": "40808"
+    },
+    "contact": {
+        "phone": "347-934-3786",
+        "servicePhone": "800600265"
+    },
+    "birthday": "1924-24-08",
+    "ip": "209.54.229.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital four official sometimes player movement Mrs. Kind senior executive everyone. Sort population reflect now huge through culture. Cost know charge positive particularly.",
+        "bio": "Loss exist thank against major would anything. Choose skill term new blood teach American which. Send wish speech success friend."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
