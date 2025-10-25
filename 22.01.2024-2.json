@@ -1,0 +1,25 @@
+{
+    "name": "Bailey Ochoa",
+    "age": 44,
+    "address": {
+        "street": "Cory Port",
+        "city": "Port Jasonmouth",
+        "state": "Missouri",
+        "zip": "46715"
+    },
+    "contact": {
+        "phone": "975.640.7898x8193",
+        "servicePhone": "800232144"
+    },
+    "birthday": "1981-10-12",
+    "ip": "105.46.23.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Join degree yourself still side suffer able religious. Mr throw sit left call investment own.\nPattern his imagine wind. Fill guess few key run hope. Democrat similar race.",
+        "bio": "Unit most garden institution boy son usually. Clearly number black civil another tell.\nEast town decade list."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
