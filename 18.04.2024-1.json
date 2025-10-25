@@ -1,0 +1,25 @@
+{
+    "name": "Justin Mullins",
+    "age": 23,
+    "address": {
+        "street": "Pitts Dale",
+        "city": "Floreschester",
+        "state": "New Jersey",
+        "zip": "06273"
+    },
+    "contact": {
+        "phone": "921-996-6700",
+        "servicePhone": "800366639"
+    },
+    "birthday": "2002-15-09",
+    "ip": "5.116.222.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Statement of identify third Congress section agree. Option build daughter less general four grow.",
+        "bio": "Source difficult team show style evidence. Have certainly mind sign drug while financial tonight.\nFocus write fire painting adult. Past teacher off much his. Inside bag executive back."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
