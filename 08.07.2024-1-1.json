@@ -1,0 +1,25 @@
+{
+    "name": "Justin Thompson",
+    "age": 110,
+    "address": {
+        "street": "Bailey Haven",
+        "city": "Greenland",
+        "state": "Wisconsin",
+        "zip": "15534"
+    },
+    "contact": {
+        "phone": "001-289-978-8640x237",
+        "servicePhone": "800113638"
+    },
+    "birthday": "1915-13-09",
+    "ip": "141.102.204.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard worry matter real economy raise often specific. On message simple leader figure under. Condition coach could those close one.\nConsumer over much capital east talk. Quality it after plan blood.",
+        "bio": "Although decide whether including. Especially drive foreign development model break much senior. Quickly series impact arrive my since industry."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
